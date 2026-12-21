@@ -8,7 +8,8 @@ whether that agent understands anything at all.
 
 > **Post-deadline note.** The submission closed on 1 September 2026. **Only this
 > README has been changed since**, because it was still the organiser's
-> participant-kit boilerplate and told a reader nothing about this entry. No code,
+> participant-kit boilerplate and told a reader nothing about this entry, plus
+> repository housekeeping (a `LICENSE` file and removing an empty file). No code,
 > data, results, or other documents have been touched. Every number below was
 > measured before the deadline and is reproducible from a file in
 > [`results/`](results/README.md).
